@@ -8,7 +8,7 @@ This project explores multiple Machine Learning algorithms, compares their perfo
 
 A Streamlit web application is also developed to allow users to enter applicant information and receive real-time predictions with approval probability.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze loan applicant data and identify important patterns.
 - Perform data preprocessing and exploratory data analysis (EDA).
@@ -47,7 +47,7 @@ A Streamlit web application is also developed to allow users to enter applicant 
 - `1` – Loan Approved
 - `0` – Loan Not Approved
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 
 Multiple classification algorithms were explored and evaluated to identify the best-performing model.
 
@@ -141,7 +141,7 @@ http://localhost:8501
 8. Enter applicant information.
 9. Generate loan approval predictions and probability.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Add more Machine Learning algorithms.
 - Improve model interpretability using SHAP.
@@ -149,13 +149,3 @@ http://localhost:8501
 - Enhance prediction explanations.
 - Deploy the application online.
 - Improve the dashboard UI and user experience.
-
-## 👩‍💻 Author
-
-**Niva Sah**
-
-- GitHub: https://github.com/niva-sah
-
----
-
-⭐ If you find this project useful, feel free to star the repository!
